@@ -1,0 +1,7 @@
+{
+  "name": "aronys",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}

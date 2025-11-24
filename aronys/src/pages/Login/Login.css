@@ -1,0 +1,60 @@
+.login-background {
+  --background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.login-card {
+  width: 90%;
+  max-width: 380px;
+  padding: 25px;
+  text-align: center;
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  background: white;
+}
+
+.login-title {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.input-box {
+  margin-bottom: 12px;
+}
+
+.login-btn {
+  margin-top: 20px;
+  --background: #4b7bec;
+  --border-radius: 10px;
+}
+
+.login-btn:hover {
+  --background: #3867d6;
+}
+
+.login-links {
+  margin-top: 15px;
+  font-size: 0.9rem;
+}
+
+.login-links a {
+  color: #3867d6;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.login-links a:hover {
+  text-decoration: underline;
+}

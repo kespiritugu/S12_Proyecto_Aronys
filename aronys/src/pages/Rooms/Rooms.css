@@ -1,0 +1,22 @@
+.room-card {
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  margin-bottom: 20px;
+}
+
+.room-card img {
+  height: 200px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.available {
+  color: #2dd36f;
+  font-weight: bold;
+}
+
+.unavailable {
+  color: #eb445a;
+  font-weight: bold;
+}

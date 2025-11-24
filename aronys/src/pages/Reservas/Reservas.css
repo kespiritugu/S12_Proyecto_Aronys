@@ -1,0 +1,24 @@
+.reservas-background {
+  --background: linear-gradient(135deg, #e0f7fa 0%, #ffffff 100%);
+}
+
+.reservas-title {
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 15px;
+}
+.reservas-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+  height: 100%;
+}
+
+.reserve-button {
+  margin-top: 20px;
+  --background: linear-gradient(135deg, #4facfe, #00f2fe);
+  --border-radius: 12px;
+}
